@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: hsl(252 90% 60%);
+  --accent: hsl(165 60% 40%);
+  --bg: hsl(230 40% 12%);
+  --surface: hsl(235 50% 14%);
+}
+
+@layer base {
+  * {
+    @apply border-gray-700;
+  }
+  
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg p-6 shadow-card;
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/80 text-white px-4 py-2 rounded-md font-medium transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-surface/80 text-white px-4 py-2 rounded-md font-medium transition-colors border border-gray-600;
+  }
+}
